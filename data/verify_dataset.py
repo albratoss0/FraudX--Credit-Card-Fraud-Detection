@@ -1,7 +1,8 @@
 import pandas as pd
 from pathlib import Path
 # load dataset
-file_path =Path("C:\\Users\\NITRO\\Downloads\\AI Project\\data\\creditcard.csv")
+BASE_DIR = Path(__file__).resolve().parent.parent
+file_path = BASE_DIR / "data" / "creditcard.csv"
 df = pd.read_csv(file_path)
 
 print ("=" *50)

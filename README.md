@@ -21,7 +21,8 @@ FraudX--Credit-Card-Fraud-Detection/
 ├── .gitattributes              # Git LFS tracking rules (*.arff, *.csv)
 ├── .gitignore                  # Ignores __pycache__/, *.pyc, .ipynb_checkpoints/
 ├── README.md                   # Project documentation
-├── convert_dataset.py          # Converts creditcard.arff to data/creditcard.csv
+├── requirements.txt            # Python package dependencies
+├── convert_dataset.py          # Converts data/creditcard.arff to data/creditcard.csv
 ├── eda.py                      # Exploratory data analysis script
 ├── data/
 │   ├── creditcard.arff         # Raw dataset in ARFF format (Git LFS)
@@ -48,12 +49,8 @@ git lfs pull
 ### 2. Install Dependencies
 
 ```bash
-pip install pandas numpy liac-arff matplotlib seaborn
+pip install -r requirements.txt
 ```
-
-### 3. Update File Paths (if running on another machine)
-
-The scripts currently reference the original local workspace paths (`C:\Users\NITRO\Downloads\AI Project\...`). If you run them from a different directory, update the input file paths in `convert_dataset.py`, `data/verify_dataset.py`, and `eda.py` to relative paths (e.g., `Path("data/creditcard.arff")` and `Path("data/creditcard.csv")`).
 
 ## Usage
 

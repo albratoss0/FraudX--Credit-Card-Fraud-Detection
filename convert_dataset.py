@@ -2,9 +2,10 @@ import arff
 import pandas as pd
 import numpy as np
 from pathlib import Path
-# input and output paths 
-input_file = Path("C:\\Users\\NITRO\\Downloads\\AI Project\\creditcard.arff")
-output_file = Path("data/creditcard.csv")
+# input and output paths
+BASE_DIR = Path(__file__).resolve().parent
+input_file = BASE_DIR / "data" / "creditcard.arff"
+output_file = BASE_DIR / "data" / "creditcard.csv"
 
 print("Reading ARFF file...")
 # Read the ARFF file
